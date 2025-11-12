@@ -1,0 +1,12 @@
+# Python Virtual Environment
+
+/venv/
+
+# Python cache
+
+**pycache**/
+\*.pyc
+
+# Log files
+
+\*.log
